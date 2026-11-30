@@ -24,6 +24,10 @@ export default function BlogPage() {
 
   const categories = [
     "All",
+    "Technical SEO & Search",
+    "Billing & Inventory ERP",
+    "Digital Transformation",
+    "WhatsApp API & AI Chatbots",
     "Digital Growth & Performance",
     "Social Media & Paid Social",
     "Performance Marketing & PPC",
@@ -49,6 +53,46 @@ export default function BlogPage() {
   ];
 
   const blogPosts: BlogPost[] = [
+    {
+      id: "seo-company-in-namakkal",
+      title: "SEO Company in Namakkal: Engineering #1 Google Rankings & Sustainable Organic Lead Flow",
+      summary:
+        "Why ranking at the top of Google Search and AI Overviews requires clean React/Next.js rendering, sub-second Core Web Vitals, structured JSON-LD schema, and high-intent commercial content.",
+      category: "Technical SEO & Search",
+      readTime: "11 min read",
+      date: "November 2026",
+      accentColor: "#24419E",
+    },
+    {
+      id: "billing-inventory-software-company-in-namakkal",
+      title: "Billing & Inventory Software Company in Namakkal: Real-Time GST Invoicing & Stock Control",
+      summary:
+        "How retail chains, wholesale distributors, and manufacturing units eliminate stock shrinkage, automate GST e-invoicing, and monitor multi-branch sales live from any device.",
+      category: "Billing & Inventory ERP",
+      readTime: "10 min read",
+      date: "November 2026",
+      accentColor: "#549B31",
+    },
+    {
+      id: "digital-transformation-company-in-namakkal",
+      title: "Digital Transformation Company in Namakkal: Modernizing Enterprise Operations for Scale",
+      summary:
+        "How regional enterprises and multi-branch businesses replace fragmented manual workflows with connected cloud platforms, real-time analytics, and intelligent automation.",
+      category: "Digital Transformation",
+      readTime: "11 min read",
+      date: "November 2026",
+      accentColor: "#DE2F28",
+    },
+    {
+      id: "whatsapp-marketing-chatbot-automation-company-in-namakkal",
+      title: "WhatsApp Marketing & Chatbot Automation Company in Namakkal: Converting Conversations into Revenue",
+      summary:
+        "How official WhatsApp Business API integration, AI-powered product catalogs, automated order/payment alerts, and click-to-WhatsApp ad funnels deliver 98% open rates.",
+      category: "WhatsApp API & AI Chatbots",
+      readTime: "10 min read",
+      date: "November 2026",
+      accentColor: "#F4A81E",
+    },
     {
       id: "best-digital-marketing-company-in-namakkal",
       title: "Best Digital Marketing Company in Namakkal: Engineering High-ROI Lead Generation & Brand Growth",

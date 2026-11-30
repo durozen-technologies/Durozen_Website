@@ -78,6 +78,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // High-Value SEO Blog Pages (Namakkal Series)
   const seoBlogRoutes: MetadataRoute.Sitemap = [
     {
+      url: `${baseUrl}/blog/seo-company-in-namakkal`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/blog/billing-inventory-software-company-in-namakkal`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/blog/digital-transformation-company-in-namakkal`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/blog/whatsapp-marketing-chatbot-automation-company-in-namakkal`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/blog/best-digital-marketing-company-in-namakkal`,
       lastModified: currentDate,
       changeFrequency: "weekly",
