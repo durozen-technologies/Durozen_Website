@@ -24,6 +24,8 @@ export default function BlogPage() {
 
   const categories = [
     "All",
+    "Digital Growth & Marketing",
+    "Google Ads & Paid Search",
     "Technical SEO & Search",
     "Billing & Inventory ERP",
     "Digital Transformation",
@@ -53,6 +55,26 @@ export default function BlogPage() {
   ];
 
   const blogPosts: BlogPost[] = [
+    {
+      id: "top-digital-marketing-companies-in-namakkal",
+      title: "Top Digital Marketing Companies in Namakkal: How Durozen Engineers Real Business Growth",
+      summary:
+        "A practical buyer's guide to evaluating digital marketing companies in Namakkal—separating agencies that sell vanity impressions from full-stack growth partners that deliver qualified leads and revenue.",
+      category: "Digital Growth & Marketing",
+      readTime: "10 min read",
+      date: "December 2026",
+      accentColor: "#24419E",
+    },
+    {
+      id: "google-ads-ppc-marketing-company-in-namakkal",
+      title: "Google Ads & PPC Marketing Company in Namakkal: Capturing Ready-to-Buy Search Demand",
+      summary:
+        "How precision keyword intent filtering, Google Tag Manager enhanced conversions, high-Quality-Score landing pages, and instant call/WhatsApp routing turn search clicks into profitable deals.",
+      category: "Google Ads & Paid Search",
+      readTime: "10 min read",
+      date: "December 2026",
+      accentColor: "#549B31",
+    },
     {
       id: "seo-company-in-namakkal",
       title: "SEO Company in Namakkal: Engineering #1 Google Rankings & Sustainable Organic Lead Flow",
