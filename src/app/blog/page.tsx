@@ -24,6 +24,10 @@ export default function BlogPage() {
 
   const categories = [
     "All",
+    "Meta Ads & Instagram Growth",
+    "Brand Authority & Content",
+    "B2B Growth & ABM",
+    "E-Commerce Growth & ROAS",
     "Digital Growth & Marketing",
     "Google Ads & Paid Search",
     "Technical SEO & Search",
@@ -55,6 +59,46 @@ export default function BlogPage() {
   ];
 
   const blogPosts: BlogPost[] = [
+    {
+      id: "meta-ads-instagram-marketing-company-in-namakkal",
+      title: "Meta Ads & Instagram Marketing Company in Namakkal: Converting Scrolls into Qualified Leads",
+      summary:
+        "How structured creative testing, bilingual Tamil-English Reels hooks, Meta Conversions API (CAPI), and Click-to-WhatsApp lead funnels turn Instagram and Facebook into predictable sales engines.",
+      category: "Meta Ads & Instagram Growth",
+      readTime: "10 min read",
+      date: "December 2026",
+      accentColor: "#DE2F28",
+    },
+    {
+      id: "content-marketing-digital-branding-company-in-namakkal",
+      title: "Content Marketing & Digital Branding Company in Namakkal: Building Category Leadership",
+      summary:
+        "How cohesive visual brand identity, authoritative SEO articles, case-study storytelling, and bilingual video scripting position your company as the #1 choice in your market.",
+      category: "Brand Authority & Content",
+      readTime: "10 min read",
+      date: "December 2026",
+      accentColor: "#F4A81E",
+    },
+    {
+      id: "b2b-lead-generation-digital-marketing-company-in-namakkal",
+      title: "B2B Lead Generation & Digital Marketing Company in Namakkal: Winning High-Value Enterprise Clients",
+      summary:
+        "How industrial suppliers, SaaS firms, logistics operators, and B2B service providers capture qualified corporate RFQs using LinkedIn targeting, commercial Google Search, and automated CRM nurturing.",
+      category: "B2B Growth & ABM",
+      readTime: "11 min read",
+      date: "December 2026",
+      accentColor: "#24419E",
+    },
+    {
+      id: "ecommerce-digital-marketing-roas-company-in-namakkal",
+      title: "E-Commerce Digital Marketing & ROAS Growth Company in Namakkal: Scaling Online Store Revenue",
+      summary:
+        "How D2C brands and retail stores multiply Return on Ad Spend (ROAS) using Google Shopping feeds, Meta Dynamic Product Ads, abandoned-cart WhatsApp recovery, and checkout speed optimization.",
+      category: "E-Commerce Growth & ROAS",
+      readTime: "10 min read",
+      date: "December 2026",
+      accentColor: "#549B31",
+    },
     {
       id: "top-digital-marketing-companies-in-namakkal",
       title: "Top Digital Marketing Companies in Namakkal: How Durozen Engineers Real Business Growth",
